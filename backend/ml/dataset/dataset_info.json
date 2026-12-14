@@ -1,0 +1,25 @@
+{
+  "name": "Comprehensive UCI Heart Disease Federation Dataset",
+  "provenance": "Combined dataset of 5 heart disease cohorts: Cleveland Clinic Foundation, Hungarian Institute of Cardiology, University Hospital of Zurich, University Hospital of Basel, and Long Beach VA Medical Center.",
+  "citation": "Janosi, A., Steinbrunn, W., Pfisterer, M., & Detrano, R. (1988). Heart Disease Data Set. UCI Machine Learning Repository.",
+  "total_records": 918,
+  "features_count": 11,
+  "target_column": "HeartDisease",
+  "class_distribution": {
+    "0 (No Heart Disease)": 410,
+    "1 (Heart Disease)": 508
+  },
+  "features": {
+    "Age": {"type": "integer", "unit": "years", "min": 28, "max": 77, "description": "Age of the patient"},
+    "Sex": {"type": "categorical", "values": ["M", "F"], "description": "Biological sex: M = Male, F = Female"},
+    "ChestPainType": {"type": "categorical", "values": ["TA", "ATA", "NAP", "ASY"], "description": "TA: Typical Angina, ATA: Atypical Angina, NAP: Non-Anginal Pain, ASY: Asymptomatic"},
+    "RestingBP": {"type": "integer", "unit": "mm Hg", "min": 80, "max": 200, "description": "Resting blood pressure"},
+    "Cholesterol": {"type": "integer", "unit": "mg/dL", "min": 100, "max": 603, "description": "Serum cholesterol level (0 values imputed via training median)"},
+    "FastingBS": {"type": "binary", "values": [0, 1], "description": "Fasting blood sugar > 120 mg/dl (1 = true, 0 = false)"},
+    "RestingECG": {"type": "categorical", "values": ["Normal", "ST", "LVH"], "description": "Normal, ST: ST-T wave abnormality, LVH: Left ventricular hypertrophy"},
+    "MaxHR": {"type": "integer", "unit": "bpm", "min": 60, "max": 202, "description": "Maximum heart rate achieved during stress test"},
+    "ExerciseAngina": {"type": "categorical", "values": ["Y", "N"], "description": "Exercise-induced angina: Y = Yes, N = No"},
+    "Oldpeak": {"type": "float", "unit": "mm", "min": -2.6, "max": 6.2, "description": "ST depression induced by exercise relative to rest"},
+    "ST_Slope": {"type": "categorical", "values": ["Up", "Flat", "Down"], "description": "Slope of the peak exercise ST segment"}
+  }
+}

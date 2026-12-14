@@ -1,0 +1,572 @@
+{
+  "champion_model_name": "Random Forest",
+  "best_score": 0.9205,
+  "dataset_name": "UCI Heart Disease Combined Federation",
+  "total_records": 918,
+  "train_records": 734,
+  "test_records": 184,
+  "feature_names": [
+    "Sex_F",
+    "Sex_M",
+    "ChestPainType_ASY",
+    "ChestPainType_ATA",
+    "ChestPainType_NAP",
+    "ChestPainType_TA",
+    "RestingECG_LVH",
+    "RestingECG_Normal",
+    "RestingECG_ST",
+    "ExerciseAngina_N",
+    "ExerciseAngina_Y",
+    "ST_Slope_Down",
+    "ST_Slope_Flat",
+    "ST_Slope_Up",
+    "FastingBS",
+    "Age",
+    "RestingBP",
+    "Cholesterol",
+    "MaxHR",
+    "Oldpeak"
+  ],
+  "models": {
+    "Logistic Regression": {
+      "name": "Logistic Regression",
+      "test_metrics": {
+        "accuracy": 0.8913,
+        "precision": 0.8942,
+        "recall": 0.9118,
+        "f1_score": 0.9029,
+        "roc_auc": 0.9329
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8474,
+        "f1_mean": 0.8633,
+        "roc_auc_mean": 0.9218
+      },
+      "confusion_matrix": [
+        [
+          71,
+          11
+        ],
+        [
+          9,
+          93
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0098
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.2451
+        },
+        {
+          "fpr": 0.0122,
+          "tpr": 0.3922
+        },
+        {
+          "fpr": 0.0244,
+          "tpr": 0.3922
+        },
+        {
+          "fpr": 0.0366,
+          "tpr": 0.5196
+        },
+        {
+          "fpr": 0.0366,
+          "tpr": 0.6176
+        },
+        {
+          "fpr": 0.0488,
+          "tpr": 0.6863
+        },
+        {
+          "fpr": 0.061,
+          "tpr": 0.6863
+        },
+        {
+          "fpr": 0.0854,
+          "tpr": 0.7941
+        },
+        {
+          "fpr": 0.0854,
+          "tpr": 0.8235
+        },
+        {
+          "fpr": 0.1098,
+          "tpr": 0.8627
+        },
+        {
+          "fpr": 0.122,
+          "tpr": 0.8627
+        },
+        {
+          "fpr": 0.122,
+          "tpr": 0.9118
+        },
+        {
+          "fpr": 0.1341,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.1585,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.3415,
+          "tpr": 0.9412
+        },
+        {
+          "fpr": 0.3415,
+          "tpr": 0.951
+        },
+        {
+          "fpr": 0.4268,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.5122,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.5244,
+          "tpr": 0.9706
+        },
+        {
+          "fpr": 0.5244,
+          "tpr": 0.9804
+        },
+        {
+          "fpr": 0.6463,
+          "tpr": 0.9902
+        },
+        {
+          "fpr": 0.7561,
+          "tpr": 0.9902
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "sample_counts": {
+        "train_samples": 734,
+        "test_samples": 184,
+        "true_negative": 71,
+        "false_positive": 11,
+        "false_negative": 9,
+        "true_positive": 93
+      }
+    },
+    "Decision Tree": {
+      "name": "Decision Tree",
+      "test_metrics": {
+        "accuracy": 0.8043,
+        "precision": 0.8235,
+        "recall": 0.8235,
+        "f1_score": 0.8235,
+        "roc_auc": 0.8632
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8147,
+        "f1_mean": 0.8344,
+        "roc_auc_mean": 0.8617
+      },
+      "confusion_matrix": [
+        [
+          64,
+          18
+        ],
+        [
+          18,
+          84
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0244,
+          "tpr": 0.098
+        },
+        {
+          "fpr": 0.0732,
+          "tpr": 0.5588
+        },
+        {
+          "fpr": 0.0732,
+          "tpr": 0.5588
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.6667
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.6765
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.6765
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.6863
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.6961
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.6961
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.7549
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.7843
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.7843
+        },
+        {
+          "fpr": 0.2195,
+          "tpr": 0.8235
+        },
+        {
+          "fpr": 0.2195,
+          "tpr": 0.8333
+        },
+        {
+          "fpr": 0.2195,
+          "tpr": 0.8333
+        },
+        {
+          "fpr": 0.2317,
+          "tpr": 0.8333
+        },
+        {
+          "fpr": 0.3171,
+          "tpr": 0.9118
+        },
+        {
+          "fpr": 0.3171,
+          "tpr": 0.9118
+        },
+        {
+          "fpr": 0.378,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.4634,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.4634,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.9878,
+          "tpr": 0.9804
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "sample_counts": {
+        "train_samples": 734,
+        "test_samples": 184,
+        "true_negative": 64,
+        "false_positive": 18,
+        "false_negative": 18,
+        "true_positive": 84
+      }
+    },
+    "Random Forest": {
+      "name": "Random Forest",
+      "test_metrics": {
+        "accuracy": 0.8967,
+        "precision": 0.9029,
+        "recall": 0.9118,
+        "f1_score": 0.9073,
+        "roc_auc": 0.9336
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8543,
+        "f1_mean": 0.8719,
+        "roc_auc_mean": 0.9314
+      },
+      "confusion_matrix": [
+        [
+          72,
+          10
+        ],
+        [
+          9,
+          93
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0098
+        },
+        {
+          "fpr": 0.0122,
+          "tpr": 0.1569
+        },
+        {
+          "fpr": 0.0122,
+          "tpr": 0.1667
+        },
+        {
+          "fpr": 0.0244,
+          "tpr": 0.3922
+        },
+        {
+          "fpr": 0.0366,
+          "tpr": 0.3922
+        },
+        {
+          "fpr": 0.0488,
+          "tpr": 0.6176
+        },
+        {
+          "fpr": 0.0488,
+          "tpr": 0.6275
+        },
+        {
+          "fpr": 0.061,
+          "tpr": 0.7647
+        },
+        {
+          "fpr": 0.0854,
+          "tpr": 0.7647
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.7941
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.8824
+        },
+        {
+          "fpr": 0.1098,
+          "tpr": 0.9118
+        },
+        {
+          "fpr": 0.1463,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.1951,
+          "tpr": 0.9314
+        },
+        {
+          "fpr": 0.1951,
+          "tpr": 0.9412
+        },
+        {
+          "fpr": 0.2195,
+          "tpr": 0.951
+        },
+        {
+          "fpr": 0.3171,
+          "tpr": 0.951
+        },
+        {
+          "fpr": 0.3659,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.3659,
+          "tpr": 0.9706
+        },
+        {
+          "fpr": 0.4756,
+          "tpr": 0.9804
+        },
+        {
+          "fpr": 0.5,
+          "tpr": 0.9804
+        },
+        {
+          "fpr": 0.5976,
+          "tpr": 0.9902
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "sample_counts": {
+        "train_samples": 734,
+        "test_samples": 184,
+        "true_negative": 72,
+        "false_positive": 10,
+        "false_negative": 9,
+        "true_positive": 93
+      }
+    },
+    "XGBoost": {
+      "name": "XGBoost",
+      "test_metrics": {
+        "accuracy": 0.8641,
+        "precision": 0.8812,
+        "recall": 0.8725,
+        "f1_score": 0.8768,
+        "roc_auc": 0.9191
+      },
+      "cv_metrics": {
+        "accuracy_mean": 0.8597,
+        "f1_mean": 0.8734,
+        "roc_auc_mean": 0.9276
+      },
+      "confusion_matrix": [
+        [
+          70,
+          12
+        ],
+        [
+          13,
+          89
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0,
+          "tpr": 0.0098
+        },
+        {
+          "fpr": 0.0122,
+          "tpr": 0.1863
+        },
+        {
+          "fpr": 0.0244,
+          "tpr": 0.2255
+        },
+        {
+          "fpr": 0.0244,
+          "tpr": 0.3137
+        },
+        {
+          "fpr": 0.0366,
+          "tpr": 0.4608
+        },
+        {
+          "fpr": 0.0488,
+          "tpr": 0.5392
+        },
+        {
+          "fpr": 0.061,
+          "tpr": 0.5392
+        },
+        {
+          "fpr": 0.0732,
+          "tpr": 0.6176
+        },
+        {
+          "fpr": 0.0854,
+          "tpr": 0.6275
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.7451
+        },
+        {
+          "fpr": 0.0976,
+          "tpr": 0.7745
+        },
+        {
+          "fpr": 0.1098,
+          "tpr": 0.8627
+        },
+        {
+          "fpr": 0.122,
+          "tpr": 0.8725
+        },
+        {
+          "fpr": 0.1463,
+          "tpr": 0.8725
+        },
+        {
+          "fpr": 0.1585,
+          "tpr": 0.8922
+        },
+        {
+          "fpr": 0.1707,
+          "tpr": 0.9118
+        },
+        {
+          "fpr": 0.1829,
+          "tpr": 0.9216
+        },
+        {
+          "fpr": 0.1829,
+          "tpr": 0.9412
+        },
+        {
+          "fpr": 0.2073,
+          "tpr": 0.951
+        },
+        {
+          "fpr": 0.2439,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.4634,
+          "tpr": 0.9608
+        },
+        {
+          "fpr": 0.6585,
+          "tpr": 0.9804
+        },
+        {
+          "fpr": 0.878,
+          "tpr": 0.9902
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "sample_counts": {
+        "train_samples": 734,
+        "test_samples": 184,
+        "true_negative": 70,
+        "false_positive": 12,
+        "false_negative": 13,
+        "true_positive": 89
+      }
+    }
+  }
+}

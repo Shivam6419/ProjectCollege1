@@ -1,0 +1,151 @@
+{
+  "detailed": [
+    {
+      "feature": "ST_Slope_Up",
+      "parent_feature": "ST_Slope",
+      "mean_abs_shap": 0.1248
+    },
+    {
+      "feature": "ChestPainType_ASY",
+      "parent_feature": "ChestPainType",
+      "mean_abs_shap": 0.0774
+    },
+    {
+      "feature": "ST_Slope_Flat",
+      "parent_feature": "ST_Slope",
+      "mean_abs_shap": 0.0746
+    },
+    {
+      "feature": "ExerciseAngina_N",
+      "parent_feature": "ExerciseAngina",
+      "mean_abs_shap": 0.0446
+    },
+    {
+      "feature": "ExerciseAngina_Y",
+      "parent_feature": "ExerciseAngina",
+      "mean_abs_shap": 0.0355
+    },
+    {
+      "feature": "Oldpeak",
+      "parent_feature": "Oldpeak",
+      "mean_abs_shap": 0.0341
+    },
+    {
+      "feature": "MaxHR",
+      "parent_feature": "MaxHR",
+      "mean_abs_shap": 0.0306
+    },
+    {
+      "feature": "Sex_F",
+      "parent_feature": "Sex",
+      "mean_abs_shap": 0.0252
+    },
+    {
+      "feature": "ChestPainType_ATA",
+      "parent_feature": "ChestPainType",
+      "mean_abs_shap": 0.0197
+    },
+    {
+      "feature": "Sex_M",
+      "parent_feature": "Sex",
+      "mean_abs_shap": 0.0191
+    },
+    {
+      "feature": "FastingBS",
+      "parent_feature": "FastingBS",
+      "mean_abs_shap": 0.0191
+    },
+    {
+      "feature": "Age",
+      "parent_feature": "Age",
+      "mean_abs_shap": 0.017
+    },
+    {
+      "feature": "Cholesterol",
+      "parent_feature": "Cholesterol",
+      "mean_abs_shap": 0.0157
+    },
+    {
+      "feature": "ChestPainType_NAP",
+      "parent_feature": "ChestPainType",
+      "mean_abs_shap": 0.0132
+    },
+    {
+      "feature": "RestingBP",
+      "parent_feature": "RestingBP",
+      "mean_abs_shap": 0.0102
+    },
+    {
+      "feature": "RestingECG_LVH",
+      "parent_feature": "RestingECG",
+      "mean_abs_shap": 0.0036
+    },
+    {
+      "feature": "ST_Slope_Down",
+      "parent_feature": "ST_Slope",
+      "mean_abs_shap": 0.0034
+    },
+    {
+      "feature": "RestingECG_Normal",
+      "parent_feature": "RestingECG",
+      "mean_abs_shap": 0.0029
+    },
+    {
+      "feature": "RestingECG_ST",
+      "parent_feature": "RestingECG",
+      "mean_abs_shap": 0.0011
+    },
+    {
+      "feature": "ChestPainType_TA",
+      "parent_feature": "ChestPainType",
+      "mean_abs_shap": 0.0008
+    }
+  ],
+  "aggregated": [
+    {
+      "feature": "ST_Slope",
+      "mean_abs_shap": 0.2028
+    },
+    {
+      "feature": "ChestPainType",
+      "mean_abs_shap": 0.1111
+    },
+    {
+      "feature": "ExerciseAngina",
+      "mean_abs_shap": 0.0801
+    },
+    {
+      "feature": "Sex",
+      "mean_abs_shap": 0.0443
+    },
+    {
+      "feature": "Oldpeak",
+      "mean_abs_shap": 0.0341
+    },
+    {
+      "feature": "MaxHR",
+      "mean_abs_shap": 0.0306
+    },
+    {
+      "feature": "FastingBS",
+      "mean_abs_shap": 0.0191
+    },
+    {
+      "feature": "Age",
+      "mean_abs_shap": 0.017
+    },
+    {
+      "feature": "Cholesterol",
+      "mean_abs_shap": 0.0157
+    },
+    {
+      "feature": "RestingBP",
+      "mean_abs_shap": 0.0102
+    },
+    {
+      "feature": "RestingECG",
+      "mean_abs_shap": 0.0076
+    }
+  ],
+  "base_value": 0.5512
+}
